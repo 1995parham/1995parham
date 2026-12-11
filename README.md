@@ -44,9 +44,10 @@
 
 ## About Me
 
-I'm a Senior Software & Platform Engineer with a Ph.D. and 10+ years building backend systems and
-cloud-native platforms — Go, Python, Kubernetes, and microservices, including a messaging layer
-handling 300k+ messages/sec. Currently based in Barcelona, Spain 🇪🇸.
+I'm a Senior Software & Platform Engineer based in Barcelona, Spain 🇪🇸, with a Ph.D. and 10+ years
+building cloud-native platforms and real-time systems at ride-hailing scale — Go, Python and
+Kubernetes, from messaging handling 300k+ messages/sec and GitOps delivery to production ML serving
+and LLM applications.
 
 I've been in love with Go since 2014 and it's still my favorite language. Python comes a close
 second, and I have an insatiable appetite for picking up whatever the problem actually needs. I'm a
@@ -93,7 +94,7 @@ Most of my work lives under an org rather than my own account. These are the one
 
 | | Organization | What lives there |
 | :---: | --- | --- |
-| <a href="https://github.com/snapp-incubator/"><img src="https://avatars.githubusercontent.com/u/89763510?s=64&v=4" width="32" alt="" /></a> | [**snapp-incubator**](https://github.com/snapp-incubator/) | Open source from Snapp!, Iran's largest ride-hailing platform |
+| <a href="https://github.com/snapp-incubator/"><img src="https://avatars.githubusercontent.com/u/89763510?s=64&v=4" width="32" alt="" /></a> | [**snapp-incubator**](https://github.com/snapp-incubator/) | Open source from Snapp!, a ride-hailing super app with 50M+ users |
 | <a href="https://github.com/rahacloud/"><img src="https://avatars.githubusercontent.com/u/240358052?s=64&v=4" width="32" alt="" /></a> | [**rahacloud**](https://github.com/rahacloud/) | Raha Cloud — infrastructure consulting and DevOps-as-a-Service |
 | <a href="https://github.com/1995parham-teaching/"><img src="https://avatars.githubusercontent.com/u/94595178?s=64&v=4" width="32" alt="" /></a> | [**1995parham-teaching**](https://github.com/1995parham-teaching/) | Course material I teach — C, Python, Go, networking, Kubernetes, LLMs |
 | <a href="https://github.com/citado/"><img src="https://avatars.githubusercontent.com/u/88397252?s=64&v=4" width="32" alt="" /></a> | [**citado**](https://github.com/citado/) | Ph.D. research — low-power wide-area network performance evaluation |
