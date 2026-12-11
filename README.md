@@ -44,10 +44,9 @@
 
 ## About Me
 
-I'm a Senior Software & Platform Engineer based in Barcelona, Spain 🇪🇸, with a Ph.D. and 10+ years
-building cloud-native platforms and real-time systems at ride-hailing scale — Go, Python and
-Kubernetes, from messaging handling 300k+ messages/sec and GitOps delivery to production ML serving
-and LLM applications.
+I'm a Senior Software & Platform Engineer with a Ph.D. and 10+ years building cloud-native platforms
+and real-time systems at ride-hailing scale — Go, Python and Kubernetes, from messaging handling
+300k+ messages/sec and GitOps delivery to production ML serving and LLM applications.
 
 I've been in love with Go since 2014 and it's still my favorite language. Python comes a close
 second, and I have an insatiable appetite for picking up whatever the problem actually needs. I'm a
